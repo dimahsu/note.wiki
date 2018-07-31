@@ -1,6 +1,7 @@
+Copied from https://deepzz.com/post/gdb-debug.html. 
+
 GDB是GNU开源组织发布的一个强大的UNIX下的程序调试工具。GDB可以调试C、C++、D、Go、python、pascal、assemble(ANSI 汇编标准)等等语言。
 
-# 使用GDB
 ## 启动
 ```
 $ gdb program           # program是你的可执行文件，一般在当前目录
